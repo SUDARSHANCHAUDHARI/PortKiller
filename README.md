@@ -20,11 +20,12 @@ _Screenshot coming soon._
 
 ## Installation
 
-Clone the private repository, then run the documented commands from its root. Install any dependencies listed under Requirements.
+Requires [SwiftBar](https://github.com/swiftbar/SwiftBar) (or xbar). Clone the repo, symlink the plugin into your SwiftBar plugins folder, then refresh SwiftBar.
 
 ```bash
 git clone https://github.com/SUDARSHANCHAUDHARI/PortKiller.git
-cd PortKiller
+# use your SwiftBar plugins folder (set in SwiftBar → Preferences)
+ln -sf "$PWD/PortKiller/portkiller.30s.py" "$HOME/Library/Application Support/SwiftBar/Plugins/portkiller.30s.py"
 ```
 
 ## Requirements
