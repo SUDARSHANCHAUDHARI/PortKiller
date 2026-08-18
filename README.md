@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
 </p>
 
-Lists processes listening on TCP ports. Click a port to SIGTERM it; use the submenu for Force kill (-9). Common dev ports are surfaced at the top. Install (SwiftBar): symlink into your plugin dir, then refresh SwiftBar: ln -s "$PWD/portkiller.30s.py" \ "$HOME/SUDARSHAN_CODE/sudarshan_repos/Config/AILaunchers/cockpit/plugins/portkiller.30s.py" chmod +x portkiller.30s.py Run standalone to preview the exact menu output:  python3 portkiller.30s.py
+Lists processes listening on TCP ports and lets you kill one from the menu bar — click a port to SIGTERM it, or use the submenu to force-kill (-9). Common dev ports are surfaced at the top.
 
 ## Screenshot
 
