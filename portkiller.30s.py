@@ -12,7 +12,7 @@ for Force kill (-9). Common dev ports are surfaced at the top.
 
 Install (SwiftBar): symlink into your plugin dir, then refresh SwiftBar:
   ln -s "$PWD/portkiller.30s.py" \\
-    "$HOME/SUDARSHAN_CODE/sudarshan_repos/Config/AILaunchers/cockpit/plugins/portkiller.30s.py"
+    "$HOME/Library/Application Support/SwiftBar/Plugins/portkiller.30s.py"
   chmod +x portkiller.30s.py
 
 Run standalone to preview the exact menu output:  python3 portkiller.30s.py
@@ -107,7 +107,7 @@ def emit(rows):
     print("-- Version: 1.0")
     print("-- Author: Sudarshan Chaudhari")
     print("-- Company: SudarshanTechLabs")
-    print("-- © 2026 SudarshanTechLabs. All rights reserved.")
+    print("-- © 2026 SudarshanTechLabs. MIT License.")
     print("-- sunny.sudarshan@gmail.com | href=mailto:sunny.sudarshan@gmail.com")
     print("Refresh | refresh=true")
 
